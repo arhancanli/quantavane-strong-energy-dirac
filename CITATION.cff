@@ -1,0 +1,94 @@
+cff-version: 1.2.0
+message: "If you use this paper or the programs, please cite them as below. The question is from E.-A. Kontou and K. Sanders, arXiv:2003.01815. Energy inequalities for Dirac fields are due to C. J. Fewster and R. Verch, math-ph/0105027, and C. J. Fewster and B. Mistry, gr-qc/0307098."
+title: "A strong energy inequality for free Dirac fields of any mass"
+authors:
+  - family-names: Canli
+    given-names: Arhan
+    affiliation: Quantavane
+    email: arhan@quantavane.com
+date-released: 2026-12-25
+version: "1.0"
+license: CC-BY-4.0
+repository-code: "https://github.com/arhancanli/quantavane-strong-energy-dirac"
+preferred-citation:
+  type: article
+  title: "A strong energy inequality for free Dirac fields of any mass"
+  authors:
+    - family-names: Canli
+      given-names: Arhan
+      affiliation: Quantavane
+  year: 2026
+  url: "https://github.com/arhancanli/quantavane-strong-energy-dirac"
+references:
+  - type: article
+    title: "Energy conditions in general relativity and quantum field theory"
+    authors:
+      - family-names: Kontou
+        given-names: Eleni-Alexandra
+      - family-names: Sanders
+        given-names: Ko
+    year: 2020
+    url: "https://arxiv.org/abs/2003.01815"
+  - type: article
+    title: "A quantum weak energy inequality for Dirac fields in curved spacetime"
+    authors:
+      - family-names: Fewster
+        given-names: Christopher J.
+      - family-names: Verch
+        given-names: Rainer
+    year: 2002
+    url: "https://arxiv.org/abs/math-ph/0105027"
+  - type: article
+    title: "Quantum weak energy inequalities for the Dirac field in flat spacetime"
+    authors:
+      - family-names: Fewster
+        given-names: Christopher J.
+      - family-names: Mistry
+        given-names: B.
+    year: 2003
+    url: "https://arxiv.org/abs/gr-qc/0307098"
+  - type: article
+    title: "An explicit quantum weak energy inequality for Dirac fields in curved spacetimes"
+    authors:
+      - family-names: Dawson
+        given-names: S. P.
+      - family-names: Fewster
+        given-names: Christopher J.
+    year: 2006
+    url: "https://arxiv.org/abs/gr-qc/0604106"
+  - type: article
+    title: "An absolute quantum energy inequality for the Dirac field in curved spacetime"
+    authors:
+      - family-names: Smith
+        given-names: Calvin J.
+    year: 2007
+    url: "https://arxiv.org/abs/0705.2203"
+  - type: article
+    title: "Quantum strong energy inequalities"
+    authors:
+      - family-names: Fewster
+        given-names: Christopher J.
+      - family-names: Kontou
+        given-names: Eleni-Alexandra
+    year: 2019
+    url: "https://arxiv.org/abs/1809.05047"
+  - type: article
+    title: "A singularity theorem for Einstein-Klein-Gordon theory"
+    authors:
+      - family-names: Brown
+        given-names: Peter J.
+      - family-names: Fewster
+        given-names: Christopher J.
+      - family-names: Kontou
+        given-names: Eleni-Alexandra
+    year: 2018
+    url: "https://arxiv.org/abs/1803.11094"
+  - type: article
+    title: "A quantum weak energy inequality for spin-one fields in curved spacetime"
+    authors:
+      - family-names: Fewster
+        given-names: Christopher J.
+      - family-names: Pfenning
+        given-names: Michael J.
+    year: 2003
+    url: "https://arxiv.org/abs/gr-qc/0303106"

@@ -1,0 +1,257 @@
+\documentclass[10pt]{article}
+\usepackage[a4paper,margin=2.2cm,top=1.9cm,bottom=2.1cm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,url}
+\newtheorem{theorem}{Theorem}\newtheorem{lemma}[theorem]{Lemma}\newtheorem{proposition}[theorem]{Proposition}
+\theoremstyle{definition}\newtheorem{definition}[theorem]{Definition}
+\newcommand{\R}{\mathbb R}\newcommand{\eps}{\varepsilon}\newcommand{\Riem}{\operatorname{Riem}}\newcommand{\tr}{\operatorname{tr}}
+\newcommand{\av}[1]{\langle #1\rangle}\newcommand{\p}{\partial}\newcommand{\half}{\tfrac12}\newcommand{\sgn}{\operatorname{sgn}}
+\newcommand{\Ds}{D\!\!\!\!/\,}\newcommand{\psb}{\bar\psi\psi}\newcommand{\cV}{\mathcal V}\newcommand{\Er}{E^{\rm ret}}
+\emergencystretch=1.5em
+\title{\vspace{-8mm}A strong energy inequality\\for free Dirac fields of any mass}
+\author{Arhan Canli\\[2pt]\small Quantavane\\\small\texttt{arhan@quantavane.com}}
+\date{Preprint, 25 December 2026, version 1.0}
+\begin{document}
+\maketitle
+\begin{abstract}
+In their review of energy conditions Kontou and Sanders (2020) list for which quantum fields an energy inequality is known whose bound does not depend on the state. For the Dirac field the entry for the strong energy condition is a question mark: no such inequality had been derived, but it was perhaps possible. We prove one. In Minkowski space, for a free Dirac field of any mass, in every Hadamard state and for every real $\chi\in H^2_0$ of a time interval, the average of $S_{uu}=T_{uu}-\half T$ along an inertial worldline satisfies $\int\chi^2\av{S_{uu}}ds\ge-\kappa\,\|\chi''\|^2/12\pi^2$, with $\kappa=1$ without a mass and $\kappa\le1.211$ for every mass. Without a mass this is the known inequality for the energy density. No term with $\av\psb$ is needed. For a scalar field with a mass the corresponding term $\half m^2\av{\phi^2}$ cannot be removed; for the Dirac field the anticommutation relations bound the contribution of each frequency from both sides, and this is enough. The method is the one of Fewster and Verch and of Fewster and Mistry for the energy density, with one change. The same argument gives a bound relative to a reference state along every timelike curve in every globally hyperbolic spacetime. Along timelike geodesics that are short compared with the curvature radius, and if seven derivatives of the curvature are bounded on the same scale, we prove an absolute inequality with explicit constants; for $mr\ge2$, $r$ the length of the geodesic, it does not depend on the mass, and for smaller $mr$ it contains a small multiple of $\log(2/mr)$. For the massive vector field in Minkowski space we give the inequality with three times the constant of a scalar field, for every mass; in curved spacetime an absolute inequality with constants uniform in the mass remains open. Interacting fields are not treated, none of the constants is claimed to be the best one, and for the null energy of the Dirac field a recent preprint reports that no such bound exists. This paper has not been peer reviewed.
+\end{abstract}
+
+\section{The question, and what is answered}
+\subsection{Whose ideas these are}
+That averages of the energy density of a free Dirac field along a timelike curve are bounded below in every Hadamard state, for every mass and in every globally hyperbolic spacetime, is a theorem of Fewster and Verch \cite{FV}. They use that both products of the field with its adjoint are positive, one for positive and one for negative frequencies. Fewster and Mistry \cite{FM} found the explicit bound in Minkowski space, with the constant $1/12\pi^2$. Dawson and Fewster \cite{DF} have an explicit bound in curved spacetime relative to a reference state, and Smith \cite{Smi} an absolute one, without numbers. Before that Vollick \cite{Vol} had treated massless Dirac fields in two dimensions. The first inequalities for the strong energy condition of a quantum field are due to Fewster and Kontou \cite{FKs}. They treat scalar fields; with a mass, or with a coupling to the curvature, their bound contains a term that depends on the state. Brown, Fewster and Kontou \cite{BFK} proved such inequalities for the classical field with a mass and drew conclusions for singularity theorems. We use these ideas; what we add is listed in Section~\ref{ans}.
+
+\subsection{The question}
+Units are $\hbar=c=1$, the signature is $(+,-,-,-)$ and the dimension is four. For a unit timelike vector $u$ let
+\[S_{uu}=S_{ab}u^au^b,\qquad S_{ab}=T_{ab}-\half g_{ab}T^c{}_c .\]
+The strong energy condition is $S_{uu}\ge0$; by Einstein's equation it says that gravity is attractive for free observers. In \cite{BFK,KS} $S_{uu}$ is called the effective energy density. Table~3 of Kontou and Sanders \cite{KS}, ``Validity of QEIs'', has three columns, for quantum weak, null and strong energy inequalities (QWEI, QNEI, QSEI). The three rows that matter here are
+\begin{center}\small\begin{tabular}{llll}
+Theory&QWEI&QNEI&QSEI\\\hline
+massive Klein--Gordon ($\xi=0$, $m>0$)&\checkmark&\checkmark&$\times$\\
+Maxwell / Proca ($m\ge0$)&\checkmark&?&?\\
+Dirac&\checkmark&?&?
+\end{tabular}\end{center}
+The caption says: ``\checkmark{} indicates that there is a state-independent QEI for all Hadamard states. $\times$ indicates that it is impossible to have a state-independent QEI, but state-dependent ones have been derived, while ? indicates that no such QEI has been derived yet but it is perhaps possible.'' The table does not say along which curves or in which spacetimes one averages. It also does not separate \emph{absolute} inequalities, whose bound depends only on the metric and on the weight function, in a local and covariant way, from \emph{difference} inequalities, which compare two states. The review also explains why there is hope for fermions. If one particle can have a negative average, then $N$ of them in the same state have $N$ times this value, and no bound can be independent of the state. ``We should note that this line of argument does not work for fermionic fields. Since they follow Pauli's exclusion principle, we cannot tensor together multiple copies of single-particle states.''
+
+\subsection{What is answered, and what is not}\label{ans}
+\emph{Dirac field, strong inequality.} Yes. Theorem~\ref{T1} is the inequality in Minkowski space along inertial worldlines, with an explicit constant for every mass. Theorem~\ref{T2} is a difference inequality along every smooth timelike curve in every globally hyperbolic spacetime, without numbers. Theorem~\ref{T4} is an absolute inequality with explicit constants along short timelike geodesics. We do not treat averages over regions of spacetime, and we have no explicit constants for long or accelerated curves. Without a mass the question is almost empty: the trace of $T_{ab}$ is then a local expression in the curvature that is the same for all states, so the strong inequality follows from the weak one of \cite{FV}. So the content of Theorems~\ref{T1} and \ref{T2} is the case $m>0$; Theorem~\ref{T4} gives explicit constants also for $m=0$.
+
+\emph{Maxwell field.} Here, too, the trace does not depend on the state, and the difference inequality of Fewster and Pfenning \cite{FP} for the energy density is one for $S_{uu}$. They assume that the Cauchy surfaces are compact and have trivial first homology group; in Minkowski space this is not needed. The absolute inequality with explicit constants along short timelike geodesics, for $S_{uu}$ and for the null energy, is Theorem~34 of our preprint \cite{S}: for the null energy with the constant $(1+\delta)/6\pi^2$ if $k\cdot u=1$, and
+\begin{equation}\int\chi^2\av{S_{uu}}\,ds\ge-(1+\delta)\,\frac{2}{16\pi^2}\,\|\chi''\|^2\label{light}\end{equation}
+with an explicit $\delta$ that vanishes in Minkowski space. For accelerated and rotating worldlines in Minkowski space Fewster and Ford \cite{FF} have closed forms of the bound for the energy density.
+
+\emph{Massive vector (Proca) field.} In the review \cite{KS} it is expected that these fields and light give examples for the strong energy condition averaged along complete timelike geodesics. In Minkowski space Proposition~\ref{P3} gives both inequalities with explicit constants, uniformly in the mass. A difference inequality in curved spacetime follows with the method of \cite{FP}, under the same hypothesis on the Cauchy surfaces. An absolute one in curved spacetime with constants uniform in the mass is open.
+
+\emph{Dirac field, null inequality.} We have nothing to add. Ye\c{s}ilkaya \cite{Yes} reports in a recent preprint that in Minkowski space the null energy of the free Dirac field, averaged along a timelike worldline with a Gaussian window, is unbounded below on one-particle Hadamard states, and says that this addresses a case listed as open in \cite{KS}. We read the abstract and did not check the proof. Section~\ref{why} explains why this does not contradict Theorem~\ref{T1}.
+
+The two rows with interacting or conformal theories in two dimensions are not our subject.
+
+\subsection{Search for earlier work}
+We read the relevant sections of \cite{KS}, \cite{FM} and parts of \cite{Smi}, the abstracts of \cite{FV,DF,FF,FKs,BFK,FP,Vol,Kam,Yes}, titles and abstracts of all $302$ papers that cite \cite{KS} in INSPIRE on 25 December 2026, filtered by words for spinor and vector fields, the titles of the $32$ papers that cite \cite{FM} and of $23$ that cite \cite{DF} or \cite{Smi}, titles in DataCite for energy inequalities with Dirac or spinor fields, and the titles of the arXiv lists gr-qc, hep-th and math-ph of December 2026 up to 25 December, filtered by words. On GitHub we searched names of repositories. We did not search Zenodo, HAL and hexagonmath.org themselves, OSF, MathOverflow, or theses. We did not find Theorems~\ref{T1}, \ref{T2}, \ref{T4} or Proposition~\ref{P3}. This is not a statement of priority.
+
+\section{Minkowski space}\label{flat}
+Let $\psi$ be a free Dirac field of mass $m\ge0$, $(i\gamma^a\p_a-m)\psi=0$, and let $T_{ab}$ be the usual symmetric stress tensor, normal ordered. Its trace is $m\,\psb$. Along an inertial worldline with proper time $s$ and $u=\p_s$
+\begin{equation}S_{uu}=\tfrac i2\bigl(\psi^*\dot\psi-\dot\psi^*\psi\bigr)-\tfrac m2\,\psi^*\gamma^0\psi .\label{suu}\end{equation}
+A state is a Hadamard state if its two-point functions differ from those of the vacuum by smooth functions. For $\chi$ on an interval let $\hat\chi(u)=\int\chi(s)e^{-ius}ds$ and $\|\chi\|^2=\int\chi^2ds$.
+\begin{theorem}\label{T1}Let $\psi$ be a free Dirac field of mass $m\ge0$ in Minkowski space, in any Hadamard state, and let $\gamma$ be an inertial worldline. For all real $\chi\in H^2_0$ of a bounded interval of $\gamma$
+\begin{equation}\int\chi^2\av{S_{uu}}\,ds\ \ge\ -\frac1\pi\int_{m/2}^\infty W(u)\,|\hat\chi(u)|^2du\ \ge\ -\frac{\kappa_m}{12\pi^2}\int\chi''^2ds,\qquad\kappa_0=1,\quad\kappa_m\le1.211 ,\label{main}\end{equation}
+\[W(u)=\frac1{2\pi^2}\sum_{\eta=\pm1}\int_m^\infty\Bigl(u-w-\frac{\eta m}2\Bigr)_{\!+}(w-\eta m)\,(w^2-m^2)^{1/2}\,dw .\]
+The bound does not depend on the state. For a fixed $\chi$ the first bound tends to $0$ for $m\to\infty$. For a Majorana field, and for a massless Weyl field, half of it is a bound.\end{theorem}
+\begin{proof}Let $\chi\in C_c^\infty$. Take a basis of spinors in which $\gamma^0$ is diagonal, with the eigenvalue $\eta=\eta_A=\pm1$ for the component $\psi_A$, and put $a_A(\xi)=\int e^{i\xi s}\chi(s)\psi_A(s)\,ds$. By Parseval's formula and integration by parts, in which the derivatives of $\chi$ cancel,
+\begin{equation}\int\chi^2S_{uu}\,ds=\sum_A\int\frac{d\xi}{2\pi}\Bigl(\xi-\frac{\eta m}2\Bigr):\!a_A(\xi)^*a_A(\xi)\!:\ .\label{four}\end{equation}
+\emph{The one step that matters.} $a_A^*a_A$ and $a_Aa_A^*$ are both positive, and their sum is a number. So with vacuum expectation values $\av\cdot_0$
+\[-\av{a_A^*a_A}_0\ \le\ \av{:\!a_A^*a_A\!:}\ \le\ \av{a_Aa_A^*}_0 .\]
+Where $\xi\ge\eta m/2$ we use the left inequality, where $\xi<\eta m/2$ the right one. The vacuum values are
+\begin{gather*}\av{a_A^*a_A}_0=\int_m^\infty\frac{(w-\eta m)(w^2-m^2)^{1/2}}{4\pi^2}\,|\hat\chi(\xi+w)|^2dw,\\\av{a_Aa_A^*}_0=\int_m^\infty\frac{(w+\eta m)(w^2-m^2)^{1/2}}{4\pi^2}\,|\hat\chi(\xi-w)|^2dw .\end{gather*}
+In the second case replace $\xi$ by $-\xi$. It gives the first expression with $-\eta$ in the place of $\eta$. Each sign belongs to two components. With $u=\xi+w$ the sum is the first inequality in \eqref{main}. The integrand vanishes unless $u>w+\eta m/2\ge m/2$.
+
+\emph{The weight.} For $m=0$ $W=u^4/12\pi^2$, and $\int_0^\infty u^4|\hat\chi|^2du=\pi\|\chi''\|^2$. Let $m>0$ and $x=u/m$. Differentiating twice, $W''=\frac{m^2}{\pi^2}g(x)$ with
+\begin{equation}g(x)=\half\Bigl[(x-\tfrac32)\bigl((x-\half)^2-1\bigr)^{1/2}+(x+\tfrac32)\bigl((x+\half)^2-1\bigr)^{1/2}\Bigr],\label{gg}\end{equation}
+where a term is $0$ if its root is not real. For $\half\le x\le\frac32$ $g^2=\frac14(x+\frac32)^3(x-\half)$, and $g/x^2$ has its maximum $\frac32$ at $x=\frac34$. For $x\ge\frac32$ $(y^2-1)^{1/2}\le y-1/2y$ gives $g\le x^2+\frac34\le\frac43x^2$. So
+\begin{equation}W''\le\frac{3u^2}{2\pi^2},\qquad W\le\frac32\cdot\frac{u^4}{12\pi^2} .\label{w2}\end{equation}
+This proves \eqref{main} with $\kappa_m\le\frac32$. For the better number write $W=\frac{u^4}{12\pi^2}\rho(x)$, $\rho(x)=12x^{-4}\int_{1/2}^x(x-y)g(y)\,dy$. For $\half\le x\le\frac32$, too, $g\le x^2+\frac34$: up to $x=1.22$ because $g\le\frac32x^2$, and then because $g/x^2$ decreases and is at most $1.28$. Hence $\rho\le1+\frac9{2x^2}\le1.18$ for $x\ge5$. On $[\half,5]$ $x^4\rho(x)$ is an increasing elementary function: with $R=(X^2-1)^{1/2}$, $J_0=\half(XR-\operatorname{arccosh}X)$, $J_1=\frac13R^3$, $J_2=\frac14(XR^3+J_0)$ and $N_\eta(X)=XJ_1-J_2-\eta(XJ_0-J_1)$ for $X\ge1$, $N_\eta=0$ for $X<1$, one has $x^4\rho=6\,[N_{+}(x-\half)+N_{-}(x+\half)]$. On a cell $[x_1,x_2]$ $\rho$ is at most $x_2^4\rho(x_2)/x_1^4$, and $4\times10^5$ cells give $\rho\le1.2109$ (\texttt{flat\_fields.py}). The maximum is $1.2108$, at $u=1.69\,m$.
+
+Both sides of \eqref{main} are continuous in $H^2_0$. For $m\to\infty$ the bound is at most a multiple of $\int_{m/2}^\infty u^4|\hat\chi|^2du\to0$. Two independent copies of a Majorana field in the same state form a Dirac field, which gives the factor one half, and a massless Weyl field is equivalent to a massless Majorana field.\end{proof}
+
+\subsection{Why there is no term with $\av\psb$}\label{why}
+For a scalar field $S_{uu}=(u\phi)^2-\half m^2\phi^2$, in Fourier space $\xi^2-\half m^2$. The commutator is a number, but it fixes the difference of the two products and not their sum. Only $\av{\phi\phi}\ge0$ is available, and where $|\xi|<m/\sqrt2$ nothing bounds the negative term. This is not a weakness of the proof: a coherent state with the field at rest has $S_{uu}=-\half m^2\phi^2$ with an amplitude as large as one likes, and this is how a scalar field drives inflation. For the Dirac field the sum of the two products is fixed. So the contribution of each frequency $\xi$ is bounded from both sides, and the average of a Hermitian form in $\psi$ that is local in $\xi$ is bounded from below if the form is positive for large $\xi>0$ and negative for large $\xi<0$. This is so for $T_{uu}$ and $S_{uu}$, and of course not for $-T_{uu}$. The mass only shifts the frequency at which one changes from one product to the other, from $0$ to $\pm m/2$. That costs the factor $1.211$ at most; for the energy density the mass costs nothing \cite{FM}.
+
+\emph{A consequence.} On average the trace cannot outweigh the energy density: $\int\chi^2\av Tds\le2\int\chi^2\av{T_{uu}}ds+\frac{\kappa_m}{6\pi^2}\|\chi''\|^2$ with $T=m\,\psb$. For a scalar field at rest $T=4T_{uu}$, with any amplitude.
+
+\emph{The null energy.} In \eqref{suu} there are only derivatives along the worldline, so the form \eqref{four} depends on the frequency alone. Particles of nearly the same frequency but of different directions enter as a square. The component $T_{ab}k^ak^b$ with a null vector $k$ contains $k^a\p_a$, that is, $k\cdot p$, which is different for different directions at the same frequency, and an average in time does not suppress these cross terms. So the argument stops there, and \cite{Yes} reports that there is no such bound.
+
+\emph{Other multiples of the trace.} For $T_{uu}-cT$ the shift is $cm$. For $|c|<1$ the bound exists and tends to $0$ for heavy fields. For $c>1$ it grows like $m^4$, since particles at rest then count negatively. The strong combination, $c=\half$, is in the good range.
+
+\subsection{How good is the bound?}
+For the window $\chi(s)=\sqrt{630}\,r^{-1/2}(\frac14-s^2/r^2)^2$ on $|s|\le r/2$ one has $\|\chi''\|^2=504/r^4$. In the unit $504/(12\pi^2r^4)$ the first bound in \eqref{main} and the exact minimum over all states whose excitations have momenta $k\le\Lambda$ are
+\begin{center}\small\begin{tabular}{lllllllll}
+$mr$&$0$&$1$&$2$&$3.4$&$6$&$12$&$25$\\\hline
+bound&$-1.000$&$-1.030$&$-1.085$&$-1.118$&$-0.955$&$-0.413$&$-0.186$\\
+minimum, $\Lambda r=60$&$-0.254$&$-0.267$&$-0.281$&$-0.259$&$-0.147$&$-0.022$&$-0.000$\\
+minimum, $\Lambda r=240$&$-0.304$&$-0.318$&$-0.334$&$-0.315$&$-0.204$&$-0.053$&$-0.005$\\
+minimum, $\Lambda r=480$&$-0.314$&$-0.328$&$-0.344$&$-0.326$&$-0.215$&$-0.061$&$-0.008$
+\end{tabular}\end{center}
+The minimum is the sum of the negative eigenvalues of the quadratic form \eqref{four} on a momentum grid, minus its value in the filled Dirac sea. It still falls slowly with $\Lambda$. So for this window and $mr\le3$ the best value is roughly a third of our bound, and for heavy fields it is much smaller. We did not compute other windows, so this is not the best constant for all $\chi$. These numbers are floating point results and are not used in any proof.
+
+\subsection{Every timelike curve}
+\begin{theorem}\label{T2}Let $(M,g)$ be a globally hyperbolic spacetime of dimension four with a spin structure, $\gamma$ a smooth timelike curve with proper time $s$, $\chi$ real, smooth and of compact support on $\gamma$, and $\omega,\omega_0$ two Hadamard states of the free Dirac field of mass $m\ge0$. Then
+\[\int\chi^2\bigl(\av{S_{uu}}_\omega-\av{S_{uu}}_{\omega_0}\bigr)ds\ \ge\ -Q ,\]
+where $Q<\infty$ depends on $\omega_0$, $\chi$, $\gamma$, $m$ and the metric, and not on $\omega$.\end{theorem}
+\begin{proof}The local terms of the renormalised tensor cancel in the difference, so $S_{uu}=T_{uu}-\frac m2\psb$. Take an orthonormal frame along $\gamma$ with $e_0=u=\gamma'$ and Fermi--Walker transport, and a spin frame that belongs to it. Then $\nabla_u\psi=\psi'+\Omega\psi$, where $\Omega=\pm\half a_i\gamma^0\gamma^i$ with the acceleration $a$ is Hermitian. In $T_{uu}=\frac i2(\psi^*\nabla_u\psi-(\nabla_u\psi)^*\psi)$ it cancels, and \eqref{suu} holds on $\gamma$. The wave front sets of the two-point functions contain only null covectors, so these can be restricted to $\gamma\times\gamma$. Let $G^-_{AB}(s,s')=\av{\psi_B^*(s')\psi_A(s)}$, $G^+_{AB}(s,s')=\av{\psi_A(s)\psi_B^*(s')}$, and $\hat G(\xi)=\iint e^{i\xi(s-s')}\chi(s)\chi(s')G(s,s')\,ds\,ds'$. Both $\hat G^\pm(\xi)$ are positive matrices, and $G^++G^-$ is the same for all states. So the smooth function $\Delta=G^-_\omega-G^-_{\omega_0}=G^+_{\omega_0}-G^+_\omega$ satisfies $-\hat G^-_{\omega_0}\le\hat\Delta\le\hat G^+_{\omega_0}$, and as in \eqref{four} the left side of the theorem is $\int\frac{d\xi}{2\pi}\tr[(\xi-\frac m2\gamma^0)\hat\Delta(\xi)]$. With $P_\eta=\half(1+\eta\gamma^0)$ it is at least $-Q$,
+\[Q=\sum_{\eta=\pm1}\Bigl[\int_{\eta m/2}^\infty\frac{d\xi}{2\pi}\Bigl(\xi-\frac{\eta m}2\Bigr)\tr P_\eta\hat G^-_{\omega_0}(\xi)+\int_{-\infty}^{\eta m/2}\frac{d\xi}{2\pi}\Bigl(\frac{\eta m}2-\xi\Bigr)\tr P_\eta\hat G^+_{\omega_0}(\xi)\Bigr].\]
+By the Hadamard condition $\hat G^-_{\omega_0}(\xi)$ decays faster than any power for $\xi\to\infty$, and $\hat G^+_{\omega_0}(\xi)$ for $\xi\to-\infty$ \cite{FV}. So $Q$ is finite.\end{proof}
+For the energy density, where the term with $\gamma^0$ is absent, this is the proof of Fewster and Verch \cite{FV}. The only change is the splitting with $P_\eta$.
+
+\section{Massive vector fields in Minkowski space}\label{vec}
+Let $A_a$ be the free field with $(\Box+m^2)A_a=0$, $\p^aA_a=0$, $m>0$, and with the stress tensor of the Lagrangian $-\frac14F^2+\half m^2A^2$, without terms that couple $A$ to the curvature:
+\[T_{ab}=-F_{ac}F_b{}^c+\tfrac14g_{ab}F_{cd}F^{cd}+m^2\bigl(A_aA_b-\half g_{ab}A_cA^c\bigr).\]
+A state is a Hadamard state if $\av{A_a(x)A_b(x')}$ differs from its value in the vacuum by a smooth function.
+\begin{proposition}\label{P3}Along an inertial worldline, for every mass $m>0$, in every Hadamard state and for all real $\chi\in H^2_0$ of a bounded interval, with a constant null vector $k$,
+\[\int\chi^2\av{S_{uu}}\,ds\ge-\frac3{16\pi^2}\|\chi''\|^2,\qquad\int\chi^2\av{T_{ab}k^ak^b}\,ds\ge-\frac{(k\cdot u)^2}{4\pi^2}\|\chi''\|^2 .\]\end{proposition}
+\begin{proof}The trace is $-m^2A_cA^c=-m^2(A_0^2-|\vec A|^2)$, so with the electric and magnetic parts $E$, $B$ of $F$
+\[S_{uu}=\half(|E|^2+|B|^2)+m^2A_0^2,\qquad T_{ab}k^ak^b=\sum_{j=1,2}(k^aF_{ab}e_j^b)^2+m^2(k^aA_a)^2,\]
+$e_1,e_2$ orthonormal and orthogonal to $k$ and $u$. Both are sums of squares of Hermitian fields $O_i$. For such a sum positivity of $\av{O_i(f)^*O_i(f)}$ gives, as for scalar fields \cite{FE,F00}, the bound $-\frac1\pi\int_m^\infty du\,|\hat\chi(u)|^2\int_m^u\rho(w)\,dw$, where $\rho$ is the density in the frequency $w$ of $\sum\av{O_iO_i}_0$. The sum over polarisations is $-g_{ab}+p_ap_b/m^2$ with $p=(w,\vec p)$. It gives $2w^2+m^2$ for $|E|^2$, $2|\vec p|^2$ for $|B|^2$ and $|\vec p|^2$ for $m^2A_0^2$; so $\rho=3(w^2-\half m^2)(w^2-m^2)^{1/2}/4\pi^2\le3w^3/4\pi^2$, and $\int_0^\infty u^4|\hat\chi|^2du=\pi\|\chi''\|^2$. For the null component it gives $3(k\cdot p)^2$, whose average over directions is $3(k\cdot u)^2(w^2+\frac13|\vec p|^2)\le4(k\cdot u)^2w^2$.\end{proof}
+\emph{The mode that is worrying for $m\to0$.} In the longitudinal polarisation $A_a$ is of the order $1/m$, but only $mA_0$, of the size $|\vec p|$, and $E$, of the size $m$, enter in $S_{uu}$. This mode contributes $w^2-\half m^2$, and so do the two transverse ones. The three together give the constant of light and of one scalar field, $2+1$. The longitudinal mode has the density of $(u\phi)^2-\half m^2\phi^2$, but as a sum of squares. That is why no term is left that depends on the state.
+
+\emph{The tensor matters.} A term $R\,A_cA^c$ in the Lagrangian adds $z\,(g_{ab}\Box-\p_a\p_b)X$, $X=A_cA^c$, to $T_{ab}$, also in Minkowski space, and $z(-\frac32\p_s^2+\half\nabla^2)X$ to $S_{uu}$. Then no bound is independent of the state, for any real $z\ne0$. To see this take coherent states for the classical solutions $A_0=\nabla^2f$, $A_i=\p_i\p_sf$ with $(\Box+m^2)f=0$. They have $B=0$, $E_i=m^2\p_if$ and $S_{uu}=\half m^4|\nabla f|^2+m^2(\nabla^2f)^2$ before the addition. (i) For a standing wave with angular momentum $2$ around the worldline all these terms vanish on it, $X=0$, and $\nabla^2X=-2\sum_{ij}(\p_i\p_j\p_sf)^2$; this excludes $z>0$. (ii) For angular momentum $1$ and wave number $p$, $f=\cos(ws)\,3j_1(p|x|)\cos\theta/p$, one has $S_{uu}=\half m^4\cos^2(ws)$ and $\half\nabla^2X=p^4\cos^2(ws)+p^2w^2\sin^2(ws)$, while for smooth $\chi$ the average of $\p_s^2X$ tends to $0$ for $p\to\infty$; this excludes $z<0$. In both cases the amplitude is free. (Only the region near the worldline matters, so $f$ may be given compactly supported data.)
+
+\emph{Curved spacetime.} There $S_{uu}$ and $T_{ab}k^ak^b$ are the same sums of squares. So the proof of Fewster and Pfenning \cite{FP} gives, along every timelike curve, a bound for the difference of two Hadamard states, if the Cauchy surfaces are compact with trivial first homology group, as they assume. For an absolute inequality with explicit constants one has to subtract a local expression that contains $p_ap_b/m^2$, and to control it for small $m$. We have not done this.
+
+\section{Curved spacetime, with explicit constants}\label{curved}
+\subsection{The field and its stress tensor}
+Let $(M,g)$ be globally hyperbolic with a spin structure, $\Ds=\gamma^a\nabla_a$ and $(i\Ds-m)\psi=0$. Then $P=\Ds^2=\nabla^a\nabla_a+q$ with $q=\pm R/4$, the sign depending on conventions, and $(i\Ds-m)(i\Ds+m)=-(P+m^2)$. Let $\sigma$ be half the signed squared geodesic distance, positive for timelike separation. For $m>0$ let
+\begin{equation}D_0(t)=\frac1{4\pi^2}\int_m^\infty(w^2-m^2)^{1/2}e^{-iwt}dw,\qquad D_n=\Bigl(-\frac d{dm^2}\Bigr)^{\!n}D_0,\qquad D_1(t)=\frac1{8\pi^2}\int_m^\infty\frac{e^{-iwt}\,dw}{(w^2-m^2)^{1/2}},\label{dn}\end{equation}
+where $t$ stands for $t-i0$, and let $F_n(\sigma)$ be the same function with $t^2=2\sigma$; $D_2(0)=1/16\pi^2m^2$. Let $A_n(x,x')$ be the matrices with $A_0=\psi_VU$, $\psi_V$ the square root of the van Vleck determinant and $U$ the parallel transport of spinors, and
+\begin{equation}2\sigma^a\nabla_aA_n+(\Box\sigma-4+2n)A_n=-2PA_{n-1}\qquad(n\ge1).\label{tra}\end{equation}
+In terms of the Hadamard coefficients of $P$, $A_1=2\cV_0$ and $A_2=4\cV_1$. Put
+\begin{equation}H_*=A_0F_0+A_1F_1+A_2\bigl(F_2-F_2(0)\bigr),\qquad d(x,x')=\av{\bar\psi(x')\psi(x)}+(i\Ds+m)H_*^- ,\label{dd}\end{equation}
+where $H^-_*$ is $H_*$ with $t+i0$ in the place of $t-i0$, and at coincidence
+\begin{equation}\av{T_{ab}}=\tfrac i4\tr\bigl[\gamma_a(\nabla_b-\nabla_{b'})d+\gamma_b(\nabla_a-\nabla_{a'})d\bigr]+c_3I_{ab}+c_4J_{ab},\qquad\av\psb=\tr d .\label{tab}\end{equation}
+Here $I_{ab},J_{ab}$ are the variations of $\int R^2$ and $\int R_{ab}R^{ab}$, normalised as in \cite{S}, and $c_3,c_4$ are free constants. The rest of the usual freedom, multiples of $m^4g_{ab}$ and $m^2G_{ab}$, belongs to the left side of Einstein's equation. For $m=0$ $F_1$ and $F_2$ are replaced by $-\frac1{16\pi^2}\log(-\sigma/\ell_0^2)$ and $-\frac\sigma{32\pi^2}(\log(-\sigma/\ell_0^2)-1)$ with a length $\ell_0$, and $F_2(0)=0$. In Appendix~\ref{app} we show that \eqref{tab} is conserved and that, for $c_3=c_4=0$, its trace is $m\av\psb+\tr[\cV_1]/4\pi^2$. This trace anomaly is known; its values here are those of \cite{DHP}, up to the coefficient of $\Box R$, which changes with $c_3$. So
+\begin{equation}\av{S_{uu}}=\av{T_{uu}}-\frac m2\av\psb-\frac{\tr[\cV_1]}{8\pi^2}\qquad(c_3=c_4=0).\label{scur}\end{equation}
+
+\subsection{The theorem}
+\begin{definition}[{\cite[Definition~13]{S}}]\label{reg}Let $\gamma:[\alpha,\beta]\to M$ be a timelike geodesic of unit speed with a parallel orthonormal frame, $e_0=\gamma'$, and $C^+_s=\{|\vec y|\le y^0\le\beta-s\}$, $C^-_s=\{|\vec y|\le-y^0\le s-\alpha\}$. It is \emph{$K$-regular of order seven} if for each $s$: (K1) $\exp_{\gamma(s)}$ is defined on neighbourhoods of $C_s^\pm$ and is a diffeomorphism from them onto open sets; (K2) $J^+(\gamma(s))\cap J^-(\gamma(\beta))\subset\exp(C_s^+)$ and $J^-(\gamma(s))\cap J^+(\gamma(\alpha))\subset\exp(C_s^-)$; (K3) on $\exp(C_s^\pm)$ $|\nabla^j\Riem|\le K^{1+j/2}$ for $0\le j\le7$, in the frame transported along the rays from $\gamma(s)$.\end{definition}
+\begin{theorem}\label{T4}Let $(M,g)$ be globally hyperbolic with a spin structure, and let $\gamma$ be a timelike geodesic of unit speed and length $r$, $K$-regular of order seven, with $\eps=r^2K\le0.06$. Let $\psi$ be a free Dirac field of mass $m\ge0$ in any Hadamard state, with the stress tensor \eqref{tab}. Then for all real $\chi\in H^2_0$ of $\gamma$
+\begin{equation}\int\chi^2\av{S_{uu}}\,ds\ \ge\ -\frac{\kappa+\delta}{12\pi^2}\,\|\chi''\|^2,\qquad\delta=D(\eps)+l(\eps)\,L+\eps^2\bigl(52\,|c_3|+32\,|c_4|\bigr),\label{cur}\end{equation}
+with $\kappa=1.211$, $L=\max(0,\log\frac2{mr})$ for $m>0$, and $\kappa=1$, $L=|\log\frac r{\sqrt2e^{\gamma_E}\ell_0}|+\frac1\pi$ for $m=0$, where $\gamma_E=0.5772\ldots$ The functions $D$ and $l$ do not depend on $m$, increase, and tend to $0$ for $\eps\to0$. Upper bounds are
+\begin{center}\small\begin{tabular}{lllllll}
+$\eps$&$0.01$&$0.02$&$0.03$&$0.04$&$0.05$&$0.06$\\\hline
+$D$, $m>0$&$0.0068$&$0.027$&$0.070$&$0.155$&$0.31$&$0.56$\\
+$D$, $m=0$&$0.0054$&$0.023$&$0.062$&$0.14$&$0.27$&$0.49$\\
+$l$&$0.00044$&$0.0026$&$0.0076$&$0.0173$&$0.0337$&$0.0593$
+\end{tabular}\end{center}
+For $c_3=c_4=0$ the same holds with $T_{uu}$ in the place of $S_{uu}$, then with $\kappa=1$ for all $m\ge0$. For a Majorana field, and for a massless Weyl field, half of the right side is a bound.\end{theorem}
+\emph{How it depends on the mass.} In Minkowski space the bound \eqref{main} holds with one constant for all masses. In curved spacetime we have this only for $mr\ge2$. For smaller $mr$ the bound grows like $l(\eps)\log(2/mr)$, because the subtraction for $m>0$ has the scale $1/m$. With a fixed length $\ell_0$ in its place, which amounts to a change of $c_3$, $c_4$ and of the coefficients of $m^2G_{ab}$ and $m^4g_{ab}$, the logarithm is that of the massless case.
+
+\emph{Size.} For $\eps=0.02$, $m=0$, $c_3=c_4=0$, $r=1$\,mm and $\ell_0$ the Planck length, $\delta=0.21$. The bound is meant for lengths $r$ far above the Planck length and below about a quarter of the curvature radius $K^{-1/2}$. The condition (K3) also limits how fast the curvature varies; it is an assumption on the metric.
+
+\emph{A test.} On $\R\times S^3$ the first bound can be computed from the exact modes. For $\eps=0.01$ and $0.04$ and $mr=0$, $0.5$, $1.7$, $5$ the part due to the curvature lies between $-0.036\,\eps$ and $-0.021\,\eps$, against $D(\eps)$ in the theorem. So \eqref{cur} is far from sharp, on the safe side.
+
+The proof is in Appendix~\ref{app}. It follows our treatment of scalar fields in \cite{E,S}, from which we use some estimates.
+
+\section{What is not shown}
+\begin{itemize}\itemsep1pt
+\item Interacting fields are not treated: no gauge fields, no Yukawa couplings, no self-interaction. The proof needs free fields and their canonical anticommutation relations. It says nothing on classical, commuting spinor fields.
+\item Massive vector fields are treated in Minkowski space only. In curved spacetime an absolute inequality with constants uniform in the mass is open, and with a term $R\,A_cA^c$ in the Lagrangian there is no bound independent of the state, not even in Minkowski space.
+\item For the null energy of the Dirac field we prove nothing. The preprint \cite{Yes} reports that it has no such lower bound.
+\item None of the constants is shown to be the best one. In Minkowski space the lowest values in Section~\ref{flat}, computed for one window, are about a third of our bound for $mr\le3$. The functions $D$ and $l$ are far from optimal, and the logarithm for small $mr$ may be a weakness of our normalisation only.
+\item Theorem~\ref{T4} is for geodesics that are short in units of the curvature, with seven derivatives of the curvature bounded. For other curves there is only Theorem~\ref{T2}, without numbers and relative to a reference state. Averages over regions of spacetime are not treated.
+\item Consequences for singularity theorems or for the expansion of the universe are not discussed here.
+\end{itemize}
+
+\section*{Programs, and how this paper was made}
+\texttt{programs/flat\_fields.py} computes the number $1.211$ in the proof of Theorem~\ref{T1}, the table of Section~\ref{flat}, and checks the sums over polarisations and the two solutions of Section~\ref{vec}. \texttt{programs/curved\_constants.py} computes the bounds for $D$ and $l$ with upward rounding, which the proof of Theorem~\ref{T4} uses, a second time with another method, and makes the test on $\R\times S^3$. Both contain wrong statements as controls, for instance the constants $1.2$ and $1$ in the place of $1.211$, or a quarter of the bound, which have to be rejected. They need Python with NumPy and run for a few seconds.
+
+AI tools were used for assistance in all parts of this work: finding and writing the proofs, the programs, the literature search, the internal checks and the text. The author takes responsibility for the content. This is a preprint. It has not been peer reviewed, and nobody outside the project has checked it. The proofs have not been formalized in a proof assistant.
+
+\appendix
+\section{Proof of Theorem \ref{T4}}\label{app}
+\subsection{Symmetry of the coefficients, and conservation}
+For $\sigma>0$ let $\tau=(2\sigma)^{1/2}$ and $G_n=\frac1{8\pi}(\tau/2m)^{n-1}J_{n-1}(m\tau)$, with $J_{-1}=-J_1$; $G_0$ contains $\frac1{4\pi}\delta(\sigma)$ in addition. These are the retarded functions that belong to the $F_n$: $G_{n+1}=-dG_n/dm^2$, $dG_n/d\sigma=\half G_{n-1}$, and ${\rm Im}\,D_n(t)=-\half G_n$ for $t>0$. Let $\Er$ be the retarded solution of $P+m^2$. By \eqref{tra}
+\begin{equation}\Er=\sum_{n\le N}A_nG_n+R_N,\qquad(P+m^2)R_N=-(PA_N)G_N .\label{exp}\end{equation}
+For a matrix $B$ let $\tilde B=\gamma^0B^*\gamma^0$, and for $f(x,x')$ let $f\Ds'=\nabla_{a'}f\,\gamma^{a'}$.
+\begin{lemma}\label{L5}Let $x$ and $x'$ be timelike related, $x$ in the future of $x'$, both on $\gamma$ or both in a small convex neighbourhood of a point of $\gamma$. For all $n\ge0$
+\begin{align}&A_n(x',x)=A_n(x,x')^{\sim},\label{sym}\\&\Ds A_n+A_n\Ds'+\half\bigl[(\Ds\sigma)A_{n+1}+A_{n+1}(\Ds'\sigma)\bigr]=0.\label{comm}\end{align}
+At coincidence $[\gamma^a\nabla_aA_n+\nabla_{a'}A_n\gamma^a]=0$ and $\tr(\gamma^0[\Ds A_n])=0$.\end{lemma}
+\begin{proof}Fix $x,x'$. For $m\to\infty$ $R_N(x,x')=O(m^{-N-1/2})$. To see this take $N'$ large and write $R_N=\sum_{N<n\le N'}A_nG_n+R_{N'}$; the terms of the sum are $O(m^{1/2-n})$. In \eqref{exp} for $N'$ the source is $O(m^{1/2-N'})$ on $J^+(x')\cap J^-(x)$, each derivative of it costs one power of $m$, and the energy estimate for $P+m^2$, in which the mass term is positive, bounds $R_{N'}$ by three derivatives of the source times a power of $m$ that does not depend on $N'$. The same holds for derivatives of $R_N$ with correspondingly larger powers. On the other hand $m^{n-1/2}G_n$ is a constant times $\cos(m\tau-\varphi_n)+O(1/m)$ and does not tend to $0$. So \emph{if $\sum_{n\le N}B_nG_n=O(m^{-N-1/2})$ for each $N$, with matrices $B_n$ that do not depend on $m$, then all $B_n$ vanish.}
+
+$i\Ds$ is formally self-adjoint for $\int\bar\psi_1\psi_2$, so $P$ is, and $\Er(x,x')=E^{\rm adv}(x',x)^\sim$ for each $m$. The expansion of $E^{\rm adv}(x',x)$ has the coefficients $A_n(x',x)$. This gives \eqref{sym}. $\Ds$ commutes with $P$, so $\Ds\Er f=\Er\Ds f$ for test spinors, that is, $\Ds\Er+\Er\Ds'=0$. In its expansion the coefficient of $G_n$, $n\ge0$, is the left side of \eqref{comm}, and the one of $G_{-1}$ is $\half[(\Ds\sigma)A_0+A_0(\Ds'\sigma)]=0$, because $U$ maps the gradient of $\sigma$ at $x'$ to minus the one at $x$. This gives \eqref{comm}.
+
+At coincidence the derivatives of $\sigma$ vanish. By \eqref{sym} $[\nabla_{a'}A_n]=[\nabla_aA_n]^\sim$. The $A_n$ are polynomials in the $\gamma^a$ with real coefficients and an even number of factors, so traces of their products with $\gamma^0\gamma^a$ are real, and $\tr(\gamma^0[\nabla_aA_n]^\sim\gamma^a)=\tr(\gamma^0\gamma^a[\nabla_aA_n])$. So \eqref{comm} times $\gamma^0$ gives $2\tr(\gamma^0[\Ds A_n])=0$.\end{proof}
+The symmetry of such coefficients is known, for scalar operators from Moretti \cite{Mor} and in general from Kami\'nski \cite{Kam}, of whose paper we read the abstract. With $F_n$ in the place of $G_n$ the same algebra shows, with $\Phi_1=P\cV_1$,
+\begin{equation}(P+m^2)H_*=4\Phi_1\bigl(F_2-F_2(0)\bigr)-\cV_1/4\pi^2,\qquad\Ds H_*+H_*\Ds'=O(|\sigma|^{3/2}\log|\sigma|).\label{hs}\end{equation}
+\emph{Conservation and trace.} Let $c_3=c_4=0$. Limits at coincidence are taken off the light cone; there $d$ differs from a function of class $C^2$ by terms whose derivatives up to order two tend to $0$. Let $E=(i\Ds-m)d$ and $E'=d\,(-i\Ds'-m)$. By \eqref{hs} and the field equation both are $v=\cV_1/4\pi^2$ up to terms whose first derivatives vanish at coincidence. The trace of \eqref{tab} is $\frac i2\tr[\Ds d-d\Ds']=m\tr d+\half\tr(E+E')=m\av\psb+\tr[v]$. For the divergence write $d$ as a sum of products $\psi(x)\bar\psi(x')$ and use $\Ds\psi=-i(\zeta+m\psi)$ with $\zeta=(i\Ds-m)\psi$, the adjoint equation, and $\gamma^aF_{ab}+F_{ab}\gamma^a=0$ for the curvature $F_{ab}=\frac14R_{abcd}\gamma^c\gamma^d$ of the spinors, which is the first Bianchi identity. The result is
+\begin{multline*}\nabla^aT_{ab}=\tfrac i4\bigl\{i\tr[\nabla_bE'-\nabla_bE-\nabla_{b'}E'+\nabla_{b'}E]\\-i\tr[\gamma_b\gamma^a\nabla_aE+\gamma^a\gamma_b\nabla_{a'}E']-m\tr[\gamma_b(E-E')]\bigr\}.\end{multline*}
+For $E=E'=v$ the first and the last trace vanish, and the second is $\tr\gamma_b[\gamma^a\nabla_av+\nabla_{a'}v\gamma^a]=0$ by Lemma~\ref{L5}, $n=2$. So $T_{ab}$ is conserved, and \eqref{scur} holds.
+
+\subsection{The splitting}
+Use a parallel spin frame on $\gamma$, in which $\gamma^0$ is constant, and $G^\pm$ as in the proof of Theorem~\ref{T2}. Let $Z_2=4\pi R_2$, the function in \eqref{exp}, for $t=s-s'<0$ from the advanced solution, and on $\gamma\times\gamma$
+\[H=H_*-\frac i{8\pi}\sgn(t)Z_2,\qquad h^+=(i\Ds+m)H\gamma^0,\qquad h^-=-(i\Ds+m)H^-\gamma^0 .\]
+As ${\rm Im}\,D_n=-\half G_n$, $h^++h^-$ is the anticommutator $G^++G^-$. So $\Delta=G^--h^-=-(G^+-h^+)$. By \eqref{zz} below $Z_2$ and $\Ds Z_2$ are $O(t^3)$, and $\Delta$ and its first derivatives have at coincidence the same limits as $d\gamma^0$. $\Delta$ is of class $C^2$, and its third derivatives have at most logarithmic singularities, so the integral over $\xi$ below converges. As for Theorem~\ref{T2}, with $\hat\Delta\ge-\hat h^-$ and $\hat\Delta\le\hat h^+$,
+\[\int\chi^2\bigl(\av{T_{uu}}-\tfrac m2\av\psb\bigr)ds=\int\frac{d\xi}{2\pi}\tr\Bigl[\Bigl(\xi-\frac m2\gamma^0\Bigr)\hat\Delta(\xi)\Bigr]\ge-Q,\]
+where $Q$ is the expression in the proof of Theorem~\ref{T2} with $h^\pm$ in the place of $G^\pm_{\omega_0}$. Let $a=\tr h^+$ and $c=\tr\gamma^0h^+$. Traces of products of $\gamma$ matrices with real coefficients are real, so $\tr h^-=\bar a$ and $\tr\gamma^0h^-=-\bar c$, and with $\xi\to-\xi$ in one half of the terms
+\begin{equation}\begin{split}Q&=\frac1{2\pi}{\rm Re}\sum_{\eta=\pm1}\int_{\eta m/2}^\infty d\xi\Bigl(\xi-\frac{\eta m}2\Bigr)\iint e^{-i\xi t}\chi(s)\chi(s')\,(a-\eta c)\,ds\,ds'\\&={\rm Re}\iint\chi(s)\chi(s')\,\frac{-1}{\pi(t-i0)^2}\Bigl[a\cos\frac{mt}2+ic\sin\frac{mt}2\Bigr]ds\,ds' .\end{split}\label{QQ}\end{equation}
+In Minkowski space $a=4iD_0'$, $c=4mD_0$, and the first line is the bound of Theorem~\ref{T1}.
+
+\subsection{The two traces}
+On $\gamma\times\gamma$ $\sigma^a=tu^a$ and $D_n'=\half tD_{n-1}$. The trace of an odd number of $\gamma$ matrices is $0$. With $\nu_n=\tr A_n$ and $\beta_n=\tr[\gamma^0\Ds A_n]$
+\begin{equation}\begin{split}a&=i\bigl[4\psi_VD_0'+\beta_0D_0+\nu_1D_1'+(\beta_1+\half t\nu_2)D_1+\beta_2(D_2-D_2(0))\bigr]+\tfrac1{8\pi}\sgn(t)\tr[\gamma^0\Ds Z_2],\\c&=m\bigl[4\psi_VD_0+\nu_1D_1+\nu_2(D_2-D_2(0))-\tfrac i{8\pi}\sgn(t)\tr Z_2\bigr].\end{split}\label{ac}\end{equation}
+(i) Let $\mathsf A(t)$ be the $3\times3$ matrix of the Jacobi fields along $\gamma$ with $\mathsf A(0)=0$, $\mathsf A'(0)=1$ at $x'$, so $\mathsf A''=-\mathcal T\mathsf A$ with the tidal matrix $\mathcal T$, $|\mathcal T|\le K$. The derivative of $U$ in a direction $e_i$ is the curvature integrated over the Jacobi field with the end value $e_i$, which gives $\tr[\gamma^0\Ds U]=2\tr[(\mathsf A'-1)\mathsf A^{-1}]$. As $\psi_V=(\det(\mathsf A/t))^{-1/2}$, $\beta_0=tb_0$ with $b_0=2\psi_Vt^{-2}\tr[1-t\mathsf A^{-1}]$, and $\beta_0D_0=2b_0D_1'$. At $t=0$ $b_0=-\frac13\tr\mathcal T$, $\psi_V=1+t^2p$ with $p=\frac1{12}\tr\mathcal T$, and $|\nu_1|=\frac13|R|\le4K$.
+
+(ii) By Lemma~\ref{L5} $\nu_n$ is symmetric in $s,s'$ and $\beta_1(s,s)=0$. So $\beta_1+\half t\nu_2=tb$ with a smooth $b$. Without the lemma there would be one more logarithmic term.
+
+(iii) $Z_2=-\Er\bigl[\Phi_1\,\tau J_1(m\tau)/m\bigr]$, and $\Ds$ commutes with $\Er$. As $\frac d{d\sigma}[\tau J_1(m\tau)/m]=J_0(m\tau)$,
+\begin{equation}\Ds Z_2(x,x')=-\int\Er(x,y)\Bigl[\frac{\tau_2J_1(m\tau_2)}m\,\Ds\Phi_1+J_0(m\tau_2)(\Ds\sigma)\Phi_1\Bigr](y,x')\,{\rm dvol}(y),\label{dz}\end{equation}
+$\tau_2=\tau(y,x')$. No derivative with respect to $x$ is left.
+
+\subsection{The remainder, uniformly in the mass}
+Let $t>0$ and $\mathcal D=J^+(x')\cap J^-(x)$; for $t<0$ reverse the time. As in \cite[Lemma~18]{S} let $p_*=\sup\psi_V^{\pm1}$, let $c_+$ be the largest coordinate speed of causal curves, $x_+=c_+/(1+c_+)$. In normal coordinates $y$ at $x$ or at $x'$, $\mathcal D$ lies in the cone of height $t$, ${\rm dvol}=\psi_V^{-2}d^4y$, the volume of $\mathcal D$ is at most $p_*^2\frac\pi3x_+^3t^4$, light rays from $x$ leave $\mathcal D$ before the parameter $x_+t$, and $|\Ds\sigma|\le2x_+t$. With $\tau_1=\tau(y,x)$
+\[\Er(x,y)=\frac1{4\pi}\Bigl[\psi_V\delta(\sigma)+\Bigl(-\psi_V\frac{mJ_1(m\tau_1)}{\tau_1}+\cV_0J_0(m\tau_1)+Z_1\Bigr)\theta(\sigma)\Bigr],\]
+up to $U$, where $\int_{\mathcal D}|Z_1|{\rm dvol}\le e_6\sup|P\cV_0|t^6$ by the energy estimate. $e_6$ is the number of \cite[Lemma~18]{S}, with a larger rate in the exponent because of the connection, the term $q$ and the mass. We use $|J_0(z)|\le\min(1,c_0z^{-1/2})$, $|J_1(z)|\le\min(\frac z2,c_1z^{-1/2},0.5819)$ with $c_0=(2/\pi)^{1/2}$, $c_1=0.8258$; for $c_1$ see \cite[Appendix~A]{E}. In most products the crude bounds already show no mass. The exception is $m\tau_1^{-1}J_1(m\tau_1)\,J_0(m\tau_2)$, which is at most $c_0c_1\tau_1^{-3/2}\tau_2^{-1/2}$.
+\begin{lemma}\label{L6}Let $e_*$ bound the factor between the frames at $y$ transported from $x'$ directly and through $x$ {\rm(\cite[Lemma~25(d)]{S})}, let $h_2$ be the majorant of $\nabla\nabla\sigma-g$ there, and $\vartheta=2e_*^2h_2<\half$. Then $\int_{\mathcal D}\tau_1^{-3/2}\tau_2^{-1/2}d^4y\le4\pi t^2(I_{\rm out}+I_{\rm in})$ with the Beta function $B$ and
+\[I_{\rm out}=B(\tfrac52,\tfrac34)\int_{\sqrt{2\vartheta}}^1\frac{v^2\,dv}{(1-v^2)^{3/4}(2b)^{1/4}(1+b)^{9/4}},\quad b^2=v^2-\vartheta,\qquad I_{\rm in}=p_*^2\Bigl[\Bigl(\frac{2\vartheta}{1-2\vartheta}\Bigr)^{3/2}\frac\pi{36}\Bigr]^{1/2}.\]\end{lemma}
+\begin{proof}Let $y=-\lambda(1,v\Omega)$, $|\Omega|=1$, $0\le v\le1$, in normal coordinates at $x$, so $d^4y=\lambda^3v^2d\lambda\,dv\,d\Omega$ and $\tau_1=\lambda(1-v^2)^{1/2}$. On $\mathcal D$ $y^0$ increases along future causal curves, so $\lambda\le t$; the same holds at $x'$. Along the ray $f(\lambda)=\sigma(y,x')$ satisfies $f(0)=\half t^2$, $f'(0)=-t$ and $|f''-(1-v^2)|\le\vartheta$. The ray is in $\mathcal D$ up to a $\lambda_*$ with $f(\lambda_*)=0$.
+
+For $v^2\ge2\vartheta$ $f\le\half[(t-\lambda)^2-b^2\lambda^2]$, so $\lambda_*\le t/(1+b)$. Then $-f'\ge t-(1-b^2)\lambda_*\ge bt$ and $f\ge bt(\lambda_*-\lambda)$. As $\tau_2^2=2f$, $\int_0^{\lambda_*}\lambda^{3/2}\tau_2^{-1/2}d\lambda\le(2bt)^{-1/4}\lambda_*^{9/4}B(\frac52,\frac34)$. For $v^2<2\vartheta$ use the inequality of Cauchy and Schwarz with $\int\tau_1^{-3}d^4y\le\frac{4\pi t}3(2\vartheta)^{3/2}(1-2\vartheta)^{-3/2}$ over this tube and $\int_{\mathcal D}\tau_2^{-1}d^4y\le p_*^4\,4\pi\frac{t^3}3\frac\pi4$, computed in normal coordinates at $x'$.\end{proof}
+With $\mu=\sup|\Phi_1|$, $\mu'=\sup|\nabla\Phi_1|$ on $\mathcal D$, $\beta_*=\int_0^1v^2(1-v^2)^{-3/4}dv\le1.7481$ and $T_*=(\sup|\cV_0|\,p_*^2\frac\pi3x_+^3t^2+e_6\sup|P\cV_0|\,t^4)/4\pi$ the five parts of \eqref{dz}, and those of $mZ_2$, add up to
+\begin{equation}\begin{gathered}|\tr[\gamma^0\Ds Z_2]|\le z_3t^3,\qquad m\,|Z_2|\le z't^3,\\z_3=4e_*\Bigl\{2x_+\mu\bigl[\half p_*x_+^2+p_*c_0c_1(I_{\rm out}+I_{\rm in})+T_*\bigr]+4\mu't\bigl[\tfrac14p_*x_+^2+p_*c_1^{4/3}2^{-2/3}\,\tfrac25\beta_*+\half T_*\bigr]\Bigr\},\\z'=e_*\mu\bigl[0.5819\,(\half p_*x_+^2+T_*)+p_*c_1^2\,\tfrac25\beta_*\bigr].\end{gathered}\label{zz}\end{equation}
+The mass has disappeared.
+
+\subsection{The sum}
+Insert \eqref{ac} in \eqref{QQ}. A term $f(s,s')\int\rho_\eta(w)e^{-iwt}dw$ in $a-\eta c$ contributes $\frac1\pi{\rm Re}\int\hat B(u)\,\half\sum_\eta\int(u-w-\frac{\eta m}2)_+\rho_\eta(w)\,dw\,du$, where $B=\chi(s)\chi(s')f$ and $\hat B(u)=\iint Be^{-iut}$. Let $L$ be as in the theorem.
+\begin{enumerate}\itemsep1pt
+\item[(A)] $\psi_V\to1$ gives the bound of Theorem~\ref{T1}. In $\psi_V-1=t^2p$ the factor $t^2$ becomes $-d^2/du^2$, and the weight is $-W''$, at most $3u^2/2\pi^2$ by \eqref{w2}, and $u^2/\pi^2$ for $m=0$.
+\item[(B)] The weights of $b_0$ and $\nu_1$ are at most $2u^2/16\pi^2$ and $u^2/16\pi^2$. With $w_1(X)=X(X^2-1)^{1/2}-\operatorname{arccosh}X\le X^2-\half-\operatorname{arccosh}X$ and $x=u/m$ the first one is $\frac{m^2}{16\pi^2}\sum w_1(x\pm\half)$, where $w_1=0$ below $1$. In the second one the half of this sum and $\int_{x-1/2}^{x+1/2}\operatorname{arccosh}\le\operatorname{arccosh}x$ appear; for $x\ge2$ this is enough, and for $x\le2$ the number is checked on cells (\texttt{curved\_constants.py}).
+\item[(C)] The weight of $tbD_1$ is $\frac1{16\pi^2}\sum_\pm\operatorname{arccosh}(x\pm\half)\le\frac1{8\pi^2}(L+ur)$, with $0$ below $1$. For $x\ge\frac32$ use concavity and $\operatorname{arccosh}x\le\min(x,\log2x)$, for $x<\frac32$ $\half\operatorname{arccosh}(x+\half)\le\min(\half\log4x,x)$. For $m=0$ the weight is $\frac1{8\pi^2}\log(\sqrt2e^{\gamma_E}\ell_0u)$, and $\int_0^{1/r}|\log ur|\,du=1/r$ gives the term $\frac1\pi$ in $L$.
+\item[(D)] $\beta_2$: in the second line of \eqref{QQ} only the imaginary part of $D_2$ enters, and $|{\rm Im}\,D_2|\le t^2/64\pi$. So this part is at most $\frac1{64\pi^2}\iint|\chi\chi'\beta_2|$.
+\item[(E)] $\nu_2$ in $c$: at most $\frac1{16\pi^2}\sup|\nu_2|\,\|\chi\|^2\int_0^\infty|\sin\frac x2J_1(x)|\frac{dx}x$, and the integral is below $0.17+0.25+1.17<1.6$ (parts below $1.164$, up to $2$, and beyond).
+\item[(F)] $Z_2$: at most $\frac{z_3+4z'}{8\pi^2}\iint|\chi\chi'||t|\le\frac{z_3+4z'}{8\pi^2\sqrt6}\,r^2\|\chi\|^2$ by \eqref{zz}.
+\item[(G)] The last term of \eqref{scur} is at most $\sup|\cV_1|/2\pi^2$ in absolute value.
+\end{enumerate}
+The factors $u^2$, $u$ and $1$ are turned into derivatives of $\chi$. For $f=f_1(s)f_2(s')$ this is Parseval's formula. In general expand $f$ by Taylor's formula in $s$ at the midpoint of $\gamma$, as in \cite[Appendix~A]{E}, with all derivatives on the factor with $s$; only the constant part in (A) and (B) is kept as $f(0,0)\|\chi'\|^2$. Then $\|\chi\|\le r^2\|\chi''\|/22.373$ and $\|\chi'\|\le r\|\chi''\|/2\pi$.
+
+\emph{Majorants.} The functions $p$ and $b_0$ on $\gamma\times\gamma$ are power series in $t^2\mathcal T$ with the majorant $e^z$ for $\mathcal T$. $\cV_0$, $\cV_1$ and $\Phi_1$ have the majorants of \cite[Lemma~18]{S}, now for the bundle of spinors, with seven derivatives of the curvature. In the frame transported along the rays, with $\psi_V=|g|^{-1/4}$ and the connection form $\varpi$, $P(\psi_Vf)=\psi_V[\p_a(g^{ab}\p_bf)+2g^{ab}\varpi_a\p_bf+Yf]$, and, with $L_P$ for the operator in the bracket, $A_n=(-2)^n\psi_Vf_n$, $f_0=1$, $f_n(y)=\half\int_0^1\lambda^{n-1}(L_Pf_{n-1})(\lambda y)\,d\lambda$. For spinors the majorant of $\varpi$ is $2^{-1/2}$ times the one for vectors: the matrix $\frac14\omega_{bc}\gamma^b\gamma^c$ with the electric and magnetic vectors $e,b$ of $\omega$ has the squared norm $\frac14(e^2+b^2+2|e\times b|)$, and the form $\omega$ has at least twice this. The term $q$ is at most $3K$. Traces cost a factor $4$. All series have non-negative coefficients, so all bounds increase with $r$. The program \texttt{curved\_constants.py} adds them, multiplied by $12\pi^2/\|\chi''\|^2$, with upward rounding. The result is $D+lL$. The numbers for $c_3,c_4$ are $\frac34$ of those in \cite[Theorem~14]{S}.
+
+\emph{The energy density.} For $T_{uu}$ and $c_3=c_4=0$ the trace $c$ and the shift $m/2$ are absent in \eqref{QQ}. Then the weights in (A), (B), (C) are smaller, namely $\frac1{\pi^2}u(u^2-m^2)^{1/2}$ in (A), at most $\frac{u^2}{8\pi^2}$ and $\frac{u^2}{16\pi^2}$ in (B), and $\frac1{8\pi^2}\operatorname{arccosh}x$ in (C), and (E) and (G) are absent.\qed
+
+\begin{thebibliography}{99}\small\itemsep0pt
+\bibitem{BFK} P.~J.~Brown, C.~J.~Fewster, E.-A.~Kontou, A singularity theorem for Einstein--Klein--Gordon theory, Gen.\ Relativ.\ Gravit.\ 50 (2018) 121, arXiv:1803.11094.
+\bibitem{S} A.~Canli, Uniform quantum energy inequalities and incompleteness from trapped surfaces in semiclassical gravity, preprint, version 3.3.1 (24 December 2026), \url{https://github.com/arhancanli/quantavane-semiclassical-singularities}.
+\bibitem{E} A.~Canli, How fast can a nonsingular universe with quantum fields expand?, preprint, version 2.0 (25 December 2026), \url{https://github.com/arhancanli/quantavane-expanding-universe-quantum-matter}.
+\bibitem{DHP} C.~Dappiaggi, T.-P.~Hack, N.~Pinamonti, The extended algebra of observables for Dirac fields and the trace anomaly of their stress-energy tensor, Rev.\ Math.\ Phys.\ 21 (2009) 1241, arXiv:0904.0612.
+\bibitem{DF} S.~P.~Dawson, C.~J.~Fewster, An explicit quantum weak energy inequality for Dirac fields in curved spacetimes, Class.\ Quantum Grav.\ 23 (2006) 6659, arXiv:gr-qc/0604106.
+\bibitem{F00} C.~J.~Fewster, A general worldline quantum inequality, Class.\ Quantum Grav.\ 17 (2000) 1897, arXiv:gr-qc/9910060.
+\bibitem{FE} C.~J.~Fewster, S.~P.~Eveson, Bounds on negative energy densities in flat spacetime, Phys.\ Rev.\ D 58 (1998) 084010, arXiv:gr-qc/9805024.
+\bibitem{FF} C.~J.~Fewster, D.~L.~Ford, Quantum energy inequalities with a twist: rotating frames along stationary worldlines, arXiv:2610.14927 (2026).
+\bibitem{FKs} C.~J.~Fewster, E.-A.~Kontou, Quantum strong energy inequalities, Phys.\ Rev.\ D 99 (2019) 045001, arXiv:1809.05047.
+\bibitem{FM} C.~J.~Fewster, B.~Mistry, Quantum weak energy inequalities for the Dirac field in flat spacetime, Phys.\ Rev.\ D 68 (2003) 105010, arXiv:gr-qc/0307098.
+\bibitem{FP} C.~J.~Fewster, M.~J.~Pfenning, A quantum weak energy inequality for spin-one fields in curved spacetime, J.\ Math.\ Phys.\ 44 (2003) 4480, arXiv:gr-qc/0303106.
+\bibitem{FV} C.~J.~Fewster, R.~Verch, A quantum weak energy inequality for Dirac fields in curved spacetime, Commun.\ Math.\ Phys.\ 225 (2002) 331, arXiv:math-ph/0105027.
+\bibitem{Kam} W.~Kami\'nski, Elementary proof of symmetry of the off-diagonal Seeley--DeWitt (and related Hadamard) coefficients, arXiv:1904.03708 (2019).
+\bibitem{KS} E.-A.~Kontou, K.~Sanders, Energy conditions in general relativity and quantum field theory, Class.\ Quantum Grav.\ 37 (2020) 193001, arXiv:2003.01815.
+\bibitem{Mor} V.~Moretti, Proof of the symmetry of the off-diagonal Hadamard/Seeley--deWitt's coefficients in $C^\infty$ Lorentzian manifolds by a ``local Wick rotation'', Commun.\ Math.\ Phys.\ 212 (2000) 165, arXiv:gr-qc/9908068.
+\bibitem{Smi} C.~J.~Smith, An absolute quantum energy inequality for the Dirac field in curved spacetime, Class.\ Quantum Grav.\ 24 (2007) 4733, arXiv:0705.2203.
+\bibitem{Vol} D.~N.~Vollick, Quantum inequalities in curved two-dimensional spacetimes, Phys.\ Rev.\ D 61 (2000) 084022.
+\bibitem{Yes} S.~Ye\c{s}ilkaya, The time-averaged null energy of the free Dirac field is unbounded below on one-particle Hadamard states, preprint, Zenodo, doi:10.5281/zenodo.25064953 (10 December 2026).
+\end{thebibliography}
+\end{document}
