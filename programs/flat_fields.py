@@ -1,5 +1,5 @@
 """Free Dirac and massive vector fields in Minkowski space, averaged along an inertial worldline: checks for the paper
-"A strong energy inequality for free Dirac fields of any mass".
+"A strong energy inequality for free Dirac and vector fields of any mass".
 
 Part 1  the supremum kappa of the weight W(u)/(u^4/12 pi^2) over all masses, with monotone cells and an exact primitive (used in the proof of Theorem 1)
 Part 2  the bound for the window (630)^(1/2) (1/4 - v^2)^2

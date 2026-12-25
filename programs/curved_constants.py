@@ -1,4 +1,4 @@
-"""Upper bounds for the functions D(eps) and l(eps) of Theorem 5 of the paper "A strong energy inequality for free Dirac fields of any mass".
+"""Upper bounds for the functions D(eps) and l(eps) of Theorem 5 of the paper "A strong energy inequality for free Dirac and vector fields of any mass".
 
 Units K = 1, so the length of the geodesic is r = eps^(1/2); everything is relative to 1/(12 pi^2) and ||chi''|| = 1.
 Part A  majorants with decimal arithmetic rounded upward (the proof uses these numbers)
