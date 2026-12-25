@@ -20,9 +20,19 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - name: Install NumPy
-        run: python3 -m pip install numpy
+      - name: Install NumPy and mpmath
+        run: python3 -m pip install numpy mpmath
       - name: flat_fields.py, flat space, constants, lowest values over states, controls
         run: ./run_and_check.sh python3 flat_fields.py
       - name: curved_constants.py, constants in curved spacetime, two methods, controls
         run: ./run_and_check.sh python3 curved_constants.py
+      - name: vector_constants.py, massive vector fields, constants of Theorem P2, controls
+        run: ./run_and_check.sh python3 vector_constants.py
+      - name: vector_second.py, the same numbers with another method, exact test on R x S^3, controls
+        run: ./run_and_check.sh python3 vector_second.py
+      - name: vector_third.py, the same numbers from a second derivation, controls
+        run: ./run_and_check.sh python3 vector_third.py
+      - name: vector_desitter.py, exact two-point function in de Sitter space, controls
+        run: ./run_and_check.sh python3 vector_desitter.py
+      - name: vector_states.py, the inequality in squeezed states, controls
+        run: ./run_and_check.sh python3 vector_states.py
