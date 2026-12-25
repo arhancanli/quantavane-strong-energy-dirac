@@ -36,3 +36,7 @@ jobs:
         run: ./run_and_check.sh python3 vector_desitter.py
       - name: vector_states.py, the inequality in squeezed states, controls
         run: ./run_and_check.sh python3 vector_states.py
+      - name: external_constants.py, Dirac field in an external field, constants of Theorem X4, controls
+        run: ./run_and_check.sh python3 external_constants.py
+      - name: external_second.py, the same numbers with another method, Landau levels, controls
+        run: ./run_and_check.sh python3 external_second.py
